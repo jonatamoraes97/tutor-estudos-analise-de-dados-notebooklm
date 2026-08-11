@@ -320,5 +320,38 @@ plano de seis meses é apenas uma estrutura possível para esse acompanhamento.
 
 ---
 
-Projeto educacional criado para o desafio da DIO. Fontes consultadas em
-**11 de agosto de 2026**.
+<details>
+<summary>Fontes usadas no projeto</summary>
+
+![Fontes](assets/01-fontes-principais.png)
+
+</details>
+
+<details>
+<summary>Prompt Ativação do Tutor</summary>
+
+![Ativação do Tutor](assets/02-ativacao-tutor.png)
+![Ativação do Tutor2](assets/02-ativacao-tutor2)
+
+</details>
+
+<details>
+<summary>Prompt Diagnóstico</summary>
+
+![Diagnóstico](assets/03-diagnostico-sql.png)
+
+</details>
+
+<details>
+<summary>Prompt Prática</summary>
+
+![Prática](assets/04-pratica-feedback.png)
+
+</details>
+
+<details>
+<summary>Ver Fontes</summary>
+
+![Fontes](assets/05-resposta-com-fontes.png)
+
+</details>
